@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: apoyo-igualdad-animal
+    runtime: static
+    buildCommand: echo 'Static site ready'
+    staticPublishPath: .
